@@ -197,16 +197,38 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Remote Com Agentic Access](https://apis.io/agentic-access/remote-com/remote-com-agentic-access/)
+- [Remote Agentic Access](https://apis.io/agentic-access/remote-com/remote-com-agentic-access/)
 
-#### JSON Schema (4)
+#### JSON Schema (61)
 
 The data models the API reads and writes.
 
 - [BillingDocument](https://apis.io/schemas/remote-com/remote-billing-document/)
-- [Company](https://apis.io/schemas/remote-com/remote-company/)
-- [Employment](https://apis.io/schemas/remote-com/remote-employment/)
-- [TimeOff](https://apis.io/schemas/remote-com/remote-time-off/)
+- [BenefitOfferCountrySummary](https://apis.io/schemas/remote-com/remote-com-benefit-offer-country-summary/)
+- [BenefitOfferList](https://apis.io/schemas/remote-com/remote-com-benefit-offer-list/)
+- [BenefitRenewalEnvelope](https://apis.io/schemas/remote-com/remote-com-benefit-renewal-envelope/)
+- [BenefitRenewalList](https://apis.io/schemas/remote-com/remote-com-benefit-renewal-list/)
+- [ComplianceProfile](https://apis.io/schemas/remote-com/remote-com-compliance-profile/)
+- [ContractAmendmentCreateRequest](https://apis.io/schemas/remote-com/remote-com-contract-amendment-create-request/)
+- [ContractAmendmentEnvelope](https://apis.io/schemas/remote-com/remote-com-contract-amendment-envelope/)
+- [ContractAmendmentList](https://apis.io/schemas/remote-com/remote-com-contract-amendment-list/)
+- [ContractDocumentEnvelope](https://apis.io/schemas/remote-com/remote-com-contract-document-envelope/)
+- [CorTerminationRequestCreate](https://apis.io/schemas/remote-com/remote-com-cor-termination-request-create/)
+- [CorTerminationRequestEnvelope](https://apis.io/schemas/remote-com/remote-com-cor-termination-request-envelope/)
+- [Country](https://apis.io/schemas/remote-com/remote-com-country/)
+- [CurrencyList](https://apis.io/schemas/remote-com/remote-com-currency-list/)
+- [CustomFieldDefinition](https://apis.io/schemas/remote-com/remote-com-custom-field-definition/)
+- [CustomFieldValue](https://apis.io/schemas/remote-com/remote-com-custom-field-value/)
+- [DepartmentCreateRequest](https://apis.io/schemas/remote-com/remote-com-department-create-request/)
+- [DepartmentEnvelope](https://apis.io/schemas/remote-com/remote-com-department-envelope/)
+- [DepartmentList](https://apis.io/schemas/remote-com/remote-com-department-list/)
+- [EligibilityCheckRequest](https://apis.io/schemas/remote-com/remote-com-eligibility-check-request/)
+- [EligibilityCheckResult](https://apis.io/schemas/remote-com/remote-com-eligibility-check-result/)
+- [EmploymentContractList](https://apis.io/schemas/remote-com/remote-com-employment-contract-list/)
+- [ExpenseCreateRequest](https://apis.io/schemas/remote-com/remote-com-expense-create-request/)
+- [ExpenseEnvelope](https://apis.io/schemas/remote-com/remote-com-expense-envelope/)
+- [ExpenseList](https://apis.io/schemas/remote-com/remote-com-expense-list/)
+- …and 36 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -265,31 +287,31 @@ Postman and Open Collection request collections.
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Remote Com Benefit Offers Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-benefit-offers-api-phrasing-overlay/)
-- [Remote Com Benefit Renewals Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-benefit-renewals-api-phrasing-overlay/)
-- [Remote Com Benefits Api Overlay](https://apis.io/overlays/remote-com/remote-com-benefits-api-overlay/)
-- [Remote Com Billing Documents Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-billing-documents-api-phrasing-overlay/)
-- [Remote Com Companies Api Overlay](https://apis.io/overlays/remote-com/remote-com-companies-api-overlay/)
-- [Remote Com Companies Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-companies-api-phrasing-overlay/)
-- [Remote Com Company Currencies Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-company-currencies-api-phrasing-overlay/)
-- [Remote Com Company Managers Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-company-managers-api-phrasing-overlay/)
-- [Remote Com Company Structure Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-company-structure-api-phrasing-overlay/)
-- [Remote Com Compliance Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-compliance-api-phrasing-overlay/)
-- [Remote Com Contract Amendments Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-contract-amendments-api-phrasing-overlay/)
-- [Remote Com Contract Documents Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-contract-documents-api-phrasing-overlay/)
-- [Remote Com Contract Eligibility Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-contract-eligibility-api-phrasing-overlay/)
-- [Remote Com Contractor Currencies Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-contractor-currencies-api-phrasing-overlay/)
-- [Remote Com Contractor Invoices Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-contractor-invoices-api-phrasing-overlay/)
-- [Remote Com Contractor Subscriptions Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-contractor-subscriptions-api-phrasing-overlay/)
-- [Remote Com Contractors Api Overlay](https://apis.io/overlays/remote-com/remote-com-contractors-api-overlay/)
-- [Remote Com Cor Termination Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-cor-termination-api-phrasing-overlay/)
-- [Remote Com Cost Calculator Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-cost-calculator-api-phrasing-overlay/)
-- [Remote Com Countries Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-countries-api-phrasing-overlay/)
-- [Remote Com Custom Fields Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-custom-fields-api-phrasing-overlay/)
-- [Remote Com Departments Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-departments-api-phrasing-overlay/)
-- [Remote Com Employment Contracts Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-employment-contracts-api-phrasing-overlay/)
-- [Remote Com Employments Api Overlay](https://apis.io/overlays/remote-com/remote-com-employments-api-overlay/)
-- [Remote Com Employments Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-employments-api-phrasing-overlay/)
+- [Remote Benefit Offers Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-benefit-offers-api-phrasing-overlay/)
+- [Remote Benefit Renewals Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-benefit-renewals-api-phrasing-overlay/)
+- [Remote Benefits Api Overlay](https://apis.io/overlays/remote-com/remote-com-benefits-api-overlay/)
+- [Remote Billing Documents Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-billing-documents-api-phrasing-overlay/)
+- [Remote Companies Api Overlay](https://apis.io/overlays/remote-com/remote-com-companies-api-overlay/)
+- [Remote Companies Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-companies-api-phrasing-overlay/)
+- [Remote Company Currencies Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-company-currencies-api-phrasing-overlay/)
+- [Remote Company Managers Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-company-managers-api-phrasing-overlay/)
+- [Remote Company Structure Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-company-structure-api-phrasing-overlay/)
+- [Remote Compliance Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-compliance-api-phrasing-overlay/)
+- [Remote Contract Amendments Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-contract-amendments-api-phrasing-overlay/)
+- [Remote Contract Documents Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-contract-documents-api-phrasing-overlay/)
+- [Remote Contract Eligibility Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-contract-eligibility-api-phrasing-overlay/)
+- [Remote Contractor Currencies Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-contractor-currencies-api-phrasing-overlay/)
+- [Remote Contractor Invoices Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-contractor-invoices-api-phrasing-overlay/)
+- [Remote Contractor Subscriptions Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-contractor-subscriptions-api-phrasing-overlay/)
+- [Remote Contractors Api Overlay](https://apis.io/overlays/remote-com/remote-com-contractors-api-overlay/)
+- [Remote Cor Termination Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-cor-termination-api-phrasing-overlay/)
+- [Remote Cost Calculator Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-cost-calculator-api-phrasing-overlay/)
+- [Remote Countries Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-countries-api-phrasing-overlay/)
+- [Remote Custom Fields Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-custom-fields-api-phrasing-overlay/)
+- [Remote Departments Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-departments-api-phrasing-overlay/)
+- [Remote Employment Contracts Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-employment-contracts-api-phrasing-overlay/)
+- [Remote Employments Api Overlay](https://apis.io/overlays/remote-com/remote-com-employments-api-overlay/)
+- [Remote Employments Api Phrasing Overlay](https://apis.io/overlays/remote-com/remote-com-employments-api-phrasing-overlay/)
 - …and 22 more published on APIs.io
 
 #### Governance rules (3)
@@ -304,34 +326,35 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Remote Com Authentication](https://apis.io/security/remote-com/remote-com-authentication/)
-- [Remote Com Domain Security](https://apis.io/security/remote-com/remote-com-domain-security/)
-- [Remote Com Trust Center](https://apis.io/security/remote-com/remote-com-trust-center/)
-- [Remote Com Vulnerability Disclosure](https://apis.io/security/remote-com/remote-com-vulnerability-disclosure/)
+- [Remote Authentication](https://apis.io/security/remote-com/remote-com-authentication/)
+- [Remote Domain Security](https://apis.io/security/remote-com/remote-com-domain-security/)
+- [Remote Trust Center](https://apis.io/security/remote-com/remote-com-trust-center/)
+- [Remote Vulnerability Disclosure](https://apis.io/security/remote-com/remote-com-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Remote Com Scopes](https://apis.io/scopes/remote-com/remote-com-scopes/)
+- [Remote Scopes](https://apis.io/scopes/remote-com/remote-com-scopes/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Remote Com Plans Pricing](https://apis.io/plans/remote-com/remote-com-plans-pricing/)
+- [Remote Plans Pricing](https://apis.io/plans/remote-com/remote-com-plans-pricing/)
+- [Remote Price Estimates](https://apis.io/plans/remote-com/remote-com-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Remote Com Rate Limits](https://apis.io/rate-limits/remote-com/remote-com-rate-limits/)
+- [Remote Rate Limits](https://apis.io/rate-limits/remote-com/remote-com-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Remote Com Finops](https://apis.io/finops/remote-com/remote-com-finops/)
+- [Remote Finops](https://apis.io/finops/remote-com/remote-com-finops/)
 
 ## Where to find this API
 
@@ -339,28 +362,31 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://remote.com)
 - [Documentation](https://developer.remote.com/docs/introduction-to-remote-mcp)
+- [Getting started](https://developer.remote.com/docs/getting-started-with-remote)
+- [API reference](https://developer.remote.com/reference)
 - [Pricing](https://remote.com/pricing)
 - [Support](https://support.remote.com)
 - [Changelog](https://developer.remote.com/docs/changelogs)
 - [Blog](https://remote.com/blog)
 - [Security](https://trust.remote.com)
+- [Compliance](https://trust.remote.com/)
 - [Terms of service](https://remote.com/legal/terms)
 - [Status](https://remote.com/status)
 
 ## API Evangelist rating
 
-**Kin Score 66.3** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 70.8** — exemplar · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.7 |
-| Contract quality | 66.7 |
+| Contract quality | 68.3 |
 | Contract governance | 31.8 |
-| Operational transparency | 52.6 |
+| Operational transparency | 52.4 |
 | Developer ergonomics | 70.2 |
-| Access clarity | 47.4 |
+| Access clarity | 68.1 |
 
-**Agent readiness 32.0** — agent-ready
+**Agent readiness 36.2** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -370,10 +396,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | derived (partial credit) |
+| Error Semantics | verified |
 | OpenAPI Examples | documented (partial credit) |
 | Rate Limit Signal | verified |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -385,6 +411,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 45.1** — Employment & Payroll
 
